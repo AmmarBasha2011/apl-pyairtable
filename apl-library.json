@@ -1,0 +1,20 @@
+{
+  "name": "pyairtable",
+  "package": "pyairtable",
+  "version": "1.0.0",
+  "title": "مكتبة pyairtable — إيرتيبل للغة APL",
+  "description": "إيرتيبل. كلمات عربية للغة APL تلف حزمة pyairtable.",
+  "entry": "pyairtable_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyairtable"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyairtable"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyairtable"
+}
